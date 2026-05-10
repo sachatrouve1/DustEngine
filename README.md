@@ -1,12 +1,12 @@
 # DustEngine
 
-## A long and ambitious project without known end, that aims to become a 3D graphic engine with an ECS (Entity Component System) architecture, based on Vulkan and ImGUI.
+A long and ambitious project without known end, that aims to become a 3D graphic engine with an ECS (Entity Component System) architecture, based on Vulkan and ImGUI.
 
 Current state: Rebuilding everything from scratch after switching libraries (previously from SFML).
 
 ---
 
-## Useful resources I found:
+### Useful resources I found:
 
 https://medium.com/@aminere/software-rendering-from-scratch-f60127a7cd58
 
