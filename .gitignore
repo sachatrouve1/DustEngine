@@ -1,0 +1,5 @@
+# Nix devhShell
+.direnv
+
+# C++ compilation files
+*.o
