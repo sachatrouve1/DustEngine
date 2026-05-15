@@ -3,3 +3,7 @@
 
 # C++ compilation files
 *.o
+
+# VScode environment
+.vscode
+.clangd

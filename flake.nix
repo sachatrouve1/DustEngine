@@ -11,8 +11,8 @@
       devShells.${system}.default = pkgs.mkShell {
 
         buildInputs = with pkgs; [
-          # CMake
           pkg-config
+          valgrind
       
           # Vulkan
           vulkan-headers
